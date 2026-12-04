@@ -1,0 +1,24 @@
+isReorderDisabled: false
+left:
+- id: 6d1f6c1e-2b7a-4c58-9a51-8c3e5f2a9b14
+  scopes:
+  - FocusedApp
+  template: 'return focusedApp.name || ""'
+  render: null
+  canvasSize: null
+  tooltip: null
+  badge: null
+  onClick: null
+  onWheelUp: null
+  onWheelDown: null
+  style:
+    fontWeight: 600
+    flexShrink: 0
+  remoteData: {}
+center: []
+right:
+- '@seelen/tb-system-tray'
+- '@seelen/tb-network-popup'
+- '@seelen/tb-media-popup'
+- '@default/power'
+- '@seelen/tb-calendar-popup'

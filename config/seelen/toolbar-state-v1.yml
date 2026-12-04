@@ -1,0 +1,41 @@
+isReorderDisabled: false
+left:
+- '@seelen/tb-user-menu'
+- id: a7fd3709-4251-4c38-8ea8-f733026deafc
+  scopes: []
+  template: return "|"
+  render: null
+  canvasSize: null
+  tooltip: null
+  badge: null
+  onClick: null
+  onWheelUp: null
+  onWheelDown: null
+  style: {}
+  remoteData: {}
+- '@default/focused-app'
+- id: e1b32f81-88e6-4961-be04-6f9eb84a33d5
+  scopes:
+  - FocusedApp
+  template: 'return focusedApp.title ? "-" : ""'
+  render: null
+  canvasSize: null
+  tooltip: null
+  badge: null
+  onClick: null
+  onWheelUp: null
+  onWheelDown: null
+  style: {}
+  remoteData: {}
+- '@default/focused-app-title'
+center: []
+right:
+- '@seelen/tb-system-tray'
+- '@seelen/tb-keyboard-selector'
+- '@seelen/tb-bluetooth-popup'
+- '@seelen/tb-network-popup'
+- '@seelen/tb-media-popup'
+- '@default/power'
+- '@seelen/tb-notifications'
+- '@seelen/tb-quick-settings'
+- '@seelen/tb-calendar-popup'

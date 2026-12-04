@@ -1,0 +1,5 @@
+/* MacLook: fonte Inter em todos os widgets do Seelen */
+:root, body, button, input {
+  font-family: "Inter", "Segoe UI Variable Text", "Segoe UI", sans-serif;
+  font-feature-settings: "cv11", "ss01";
+}

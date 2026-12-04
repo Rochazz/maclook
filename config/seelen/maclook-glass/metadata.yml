@@ -1,0 +1,12 @@
+id: "@maclook/glass"
+metadata:
+  displayName: MacLook Glass
+  description: Vidro translucido, cantos arredondados, fonte Inter e ampliacao no dock (MacLook)
+  tags:
+    - weg
+    - toolbar
+styles:
+  "@seelen/weg": !include styles/weg.css
+  "@seelen/fancy-toolbar": !include styles/toolbar.css
+  "@seelen/weg-preview": !include styles/weg-preview.css
+sharedStyles: !include styles/shared.css

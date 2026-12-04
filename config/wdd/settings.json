@@ -1,0 +1,31 @@
+{
+    "darkMode":  false,
+    "changeLockScreen":  false,
+    "enableShuffle":  false,
+    "lastShuffleDate":  null,
+    "locationMode":  -1,
+    "location":  null,
+    "latitude":  null,
+    "longitude":  null,
+    "sunriseTime":  "06:00:00",
+    "sunsetTime":  "18:00:00",
+    "sunriseSunsetDuration":  0,
+    "activeThemes":  [
+                         "Tahoe_Abstract"
+                     ],
+    "appearanceMode":  0,
+    "lockScreenDisplayIndex":  -1,
+    "lockScreenTheme":  null,
+    "themeShuffleMode":  2,
+    "lastShuffleTime":  null,
+    "shuffleHistory":  null,
+    "favoriteThemes":  null,
+    "showInstalledOnly":  false,
+    "language":  "pt-br",
+    "autoUpdateCheck":  true,
+    "lastUpdateCheckTime":  "12/03/2026 21:13:21",
+    "hideTrayIcon":  false,
+    "fullScreenPause":  false,
+    "enableScripts":  false,
+    "debugLogging":  false
+}

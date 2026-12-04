@@ -1,0 +1,103 @@
+/* MacLook: dock de vidro com ampliacao suave e animacao ao abrir apps */
+.taskbar {
+  background-color: rgb(24 26 32 / 0.42) !important;
+  border: 1px solid rgb(255 255 255 / 0.16);
+  border-radius: 22px !important;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.22), 0 12px 36px rgb(0 0 0 / 0.38);
+  backdrop-filter: blur(30px) saturate(180%);
+}
+.taskbar > .weg-items-container { overflow: visible !important; }
+.weg-item {
+  background-color: transparent !important;
+  box-shadow: none !important;
+  overflow: visible !important;
+  transform-origin: 50% 100%;
+  transition: transform 260ms cubic-bezier(0.25, 1.35, 0.4, 1), width 200ms ease, height 200ms ease, padding 200ms ease !important;
+  animation: maclook-entrar 420ms cubic-bezier(0.25, 1.4, 0.4, 1) backwards;
+}
+/* Ampliacao estilo macOS: o icone sob o mouse cresce mais, os vizinhos um pouco */
+.horizontal .weg-item:hover { transform: scale(1.32) translateY(-4px); background-color: transparent !important; }
+.horizontal .weg-item:hover + .weg-item,
+.horizontal .weg-item:has(+ .weg-item:hover) { transform: scale(1.14) translateY(-2px); }
+.vertical .weg-item:hover { transform: scale(1.3); transform-origin: 0 50%; }
+/* Clique: icone afunda de leve */
+.weg-item:active { transform: scale(1.18) translateY(2px) !important; transition-duration: 90ms !important; }
+.weg-item-open-sign {
+  background-color: rgb(242 244 247 / 0.8) !important;
+  border-radius: 999px !important;
+  animation: maclook-ponto 300ms ease-out backwards;
+}
+.weg-separator { opacity: 0.3; }
+
+/* Player de musica: pilula de vidro arredondada, capa com cantos suaves, botoes redondos */
+.weg-item.media-session-container {
+  overflow: hidden !important;
+  border-radius: 14px !important;
+  background-color: rgb(255 255 255 / 0.06) !important;
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.12), 0 4px 14px rgb(0 0 0 / 0.28) !important;
+  isolation: isolate;
+}
+.horizontal .weg-item.media-session-container:hover { transform: translateY(-2px) scale(1.03); }
+.horizontal .weg-item.media-session-container:hover + .weg-item,
+.horizontal .weg-item:has(+ .weg-item.media-session-container:hover) { transform: none; }
+.weg-item.media-session-container:active { transform: scale(0.98) !important; }
+.weg-item.media-session-container .media-session { border-radius: inherit; overflow: hidden; }
+.weg-item.media-session-container .media-session-blurred-thumbnail-container {
+  background-color: transparent !important;
+  inset: 0;
+}
+.weg-item.media-session-container .media-session-blurred-thumbnail {
+  object-fit: cover !important;
+  transform: scale(1.6);
+  filter: blur(18px) saturate(1.5) brightness(0.55) !important;
+}
+.weg-item.media-session-container .media-session-thumbnail-container {
+  padding: 4px;
+  box-sizing: border-box;
+}
+.weg-item.media-session-container .media-session-thumbnail {
+  border-radius: 9px !important;
+  object-fit: cover !important;
+  background: rgb(0 0 0 / 0.25) !important;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.45);
+}
+.weg-item.media-session-container .media-session-app-icon {
+  right: 2px !important;
+  bottom: 2px !important;
+  width: 30% !important;
+  border-radius: 999px;
+  filter: drop-shadow(0 1px 2px rgb(0 0 0 / 0.6));
+}
+.weg-item.media-session-container .media-session-info { padding: 3px 8px 3px 4px; gap: 1px; }
+.weg-item.media-session-container .media-session-title {
+  color: rgb(255 255 255 / 0.95) !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.1px !important;
+  text-shadow: 0 1px 2px rgb(0 0 0 / 0.5);
+  margin: 0 0 1px !important;
+}
+.weg-item.media-session-container .media-session-actions { color: rgb(255 255 255 / 0.92) !important; gap: 4px !important; }
+.weg-item.media-session-container .media-session-actions button {
+  width: 22px; height: 22px; padding: 0 !important;
+  display: grid; place-items: center;
+  border-radius: 999px !important;
+  background: transparent !important;
+  transition: background-color 150ms ease, transform 120ms ease;
+}
+.weg-item.media-session-container .media-session-actions button:hover { background: rgb(255 255 255 / 0.16) !important; }
+.weg-item.media-session-container .media-session-actions button:active { transform: scale(0.88); }
+.weg-item.media-session-container .media-session-actions .svg-icon { height: 13px !important; }
+@keyframes maclook-entrar {
+  from { opacity: 0; transform: scale(0.4) translateY(14px); }
+  to   { opacity: 1; transform: none; }
+}
+@keyframes maclook-ponto {
+  from { opacity: 0; transform: scale(0); }
+  to   { opacity: 1; transform: scale(1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .weg-item, .weg-item-open-sign { transition: none !important; animation: none !important; }
+  .horizontal .weg-item:hover, .vertical .weg-item:hover,
+  .horizontal .weg-item:hover + .weg-item, .horizontal .weg-item:has(+ .weg-item:hover) { transform: none; }
+}

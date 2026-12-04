@@ -1,0 +1,22 @@
+# Gerados na instalacao ou pessoais: nunca vao para o repositorio
+backup/
+logs/
+manifest.json
+estado.txt
+downloads/
+apps/
+cursors/
+wallpaper/
+tools/
+DynamicIsland/
+
+# Dados da Dynamic Island (%APPDATA%\DynamicIsland) e builds
+DynamicIsland-dados/
+node_modules/
+dist/
+release/
+
+# Segredos
+.env
+.env.*
+*.log

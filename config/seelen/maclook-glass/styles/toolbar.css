@@ -1,0 +1,17 @@
+/* MacLook: barra superior minimalista (so nome do app, Wi-Fi, volume, bateria e relogio) */
+.ft-bar {
+  background-color: rgb(18 20 26 / 0.28) !important;
+  border: none !important;
+  box-shadow: none !important;
+  backdrop-filter: blur(28px) saturate(170%);
+  color: rgb(245 247 250 / 0.94);
+  font-size: 12.5px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+.ft-bar-left, .ft-bar-right { gap: 2px; }
+.ft-bar-left { padding-left: 10px; }
+.ft-bar-right { padding-right: 8px; }
+.ft-bar-item { background: transparent !important; box-shadow: none !important; }
+.ft-bar-item.ft-bar-item-clickable { border-radius: 6px; transition: background-color 160ms ease; }
+.ft-bar-item.ft-bar-item-clickable:hover { background-color: rgb(255 255 255 / 0.12) !important; }

@@ -1,0 +1,21 @@
+{
+	"rules": [
+		{
+			"type": "global",
+			"titleBarColor": "System",
+			"backdropPreference": "Acrylic",
+			"cornerPreference": "Rounded",
+			"extendFrameIntoClientArea": false,
+			"enableBlurBehind": false
+		},
+		{
+			"type": "process",
+			"processName": "explorer"
+		},
+		{
+			"type": "process",
+			"processName": "notepad"
+		}
+	],
+	"telemetryEnabled": false
+}

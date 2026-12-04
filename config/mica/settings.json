@@ -1,0 +1,67 @@
+{
+    "rules":  [
+                  {
+                      "type":  "global",
+                      "titleBarColor":  "System",
+                      "backdropPreference":  "Default",
+                      "cornerPreference":  "Rounded",
+                      "extendFrameIntoClientArea":  false,
+                      "enableBlurBehind":  false
+                  },
+                  {
+                      "type":  "process",
+                      "processName":  "explorer",
+                      "titleBarColor":  "System",
+                      "backdropPreference":  "Acrylic",
+                      "cornerPreference":  "Rounded",
+                      "extendFrameIntoClientArea":  false,
+                      "enableBlurBehind":  false
+                  },
+                  {
+                      "type":  "process",
+                      "processName":  "notepad",
+                      "titleBarColor":  "System",
+                      "backdropPreference":  "Acrylic",
+                      "cornerPreference":  "Rounded",
+                      "extendFrameIntoClientArea":  false,
+                      "enableBlurBehind":  false
+                  },
+                  {
+                      "type":  "process",
+                      "processName":  "Taskmgr",
+                      "titleBarColor":  "System",
+                      "backdropPreference":  "Acrylic",
+                      "cornerPreference":  "Rounded",
+                      "extendFrameIntoClientArea":  false,
+                      "enableBlurBehind":  false
+                  },
+                  {
+                      "type":  "process",
+                      "processName":  "regedit",
+                      "titleBarColor":  "System",
+                      "backdropPreference":  "Acrylic",
+                      "cornerPreference":  "Rounded",
+                      "extendFrameIntoClientArea":  false,
+                      "enableBlurBehind":  false
+                  },
+                  {
+                      "type":  "process",
+                      "processName":  "mmc",
+                      "titleBarColor":  "System",
+                      "backdropPreference":  "Acrylic",
+                      "cornerPreference":  "Rounded",
+                      "extendFrameIntoClientArea":  false,
+                      "enableBlurBehind":  false
+                  },
+                  {
+                      "type":  "process",
+                      "processName":  "SystemSettings",
+                      "titleBarColor":  "System",
+                      "backdropPreference":  "Acrylic",
+                      "cornerPreference":  "Rounded",
+                      "extendFrameIntoClientArea":  false,
+                      "enableBlurBehind":  false
+                  }
+              ],
+    "telemetryEnabled":  false
+}
